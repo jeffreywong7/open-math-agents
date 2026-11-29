@@ -14,7 +14,7 @@ theorem OMA.solution : OMA.R_Erdos1052_erdos_1052_R3_H2_R2_H2_R2.H1 := by
   constructor
   · rintro ⟨hp, ⟨k, hk⟩⟩
     have hpow : p ^ e % 3 = 2 := by
-      rw [Nat.pow_mod, hp, hk, Nat.pow_succ, Nat.mul_mod, even_power]
+      rw [Nat.pow_mod, hp, hk, Nat.pow_add, Nat.pow_one, Nat.mul_mod, even_power]
     rw [Nat.dvd_iff_mod_eq_zero, Nat.add_mod, hpow]
   · rintro (hp | ⟨hp, ⟨k, hk⟩⟩)
     · rw [Nat.dvd_iff_mod_eq_zero, Nat.add_mod, Nat.pow_mod, hp, Nat.one_pow]
